@@ -1,0 +1,6 @@
+{
+  "name": "Sudan Life",
+  "description": "لعبة عالم مفتوح ثلاثية الأبعاد تحاكي الحياة اليومية في أحياء الخرطوم: الصحافة زلط، الديم، والحلة الجديدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

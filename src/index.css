@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Cairo', 'Tajawal', system-ui, -apple-system, sans-serif;
+    background-color: #1b1612;
+    color: #f7f1e3;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: 'Cairo', system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-panel {
+  background-color: rgba(24, 19, 15, 0.86);
+  border: 1px solid rgba(229, 190, 122, 0.28);
+  box-shadow: 0 8px 24px rgba(10, 7, 4, 0.42);
+}
+
+.hud-panel-light {
+  background-color: rgba(34, 27, 21, 0.92);
+  border: 1px solid rgba(229, 190, 122, 0.36);
+  box-shadow: 0 12px 32px rgba(8, 5, 3, 0.55);
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.72), 0 0 1px rgba(0, 0, 0, 0.9);
+}
+
+.hud-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.hud-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.hud-scroll::-webkit-scrollbar-thumb {
+  background: rgba(229, 190, 122, 0.35);
+  border-radius: 999px;
+}
+
+button:focus-visible {
+  outline: 2px solid #e5be7a;
+  outline-offset: 2px;
+}
